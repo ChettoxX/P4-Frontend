@@ -1,0 +1,48 @@
+.home-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.home-title {
+  margin-bottom: 20px;
+  color: #14171a;
+}
+
+.home-loading {
+  text-align: center;
+  padding: 20px;
+  color: #657786;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.pagination-button {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #e1e8ed;
+  background-color: #fff;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.pagination-button:disabled {
+  background-color: #f5f8fa;
+  cursor: not-allowed;
+  color: #657786;
+}
+
+.pagination-button:hover:not(:disabled) {
+  background-color: #1da1f2;
+  color: white;
+  border-color: #1da1f2;
+}
+
+.pagination-info {
+  padding: 8px 16px;
+  color: #657786;
+}

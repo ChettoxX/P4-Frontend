@@ -1,0 +1,27 @@
+.TitleContainer h1 {
+  color: #1da1f2;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.TitleContainer {
+  background-color: rgba(25, 39, 52, 0.85);
+  border: 1px solid #38444d;
+  border-radius: 12px;
+  padding: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.MainContainer {
+  width: 100%;
+  min-height: 100vh;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 28px;
+  background-color: #15202b;
+}

@@ -1,0 +1,58 @@
+.post-card-author {
+  color: #f0f0f0;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.post-card-content {
+  color: #d9d9d9;
+  margin-top: 8px;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.post-card-date {
+  color: #8899a6;
+  font-size: 0.8rem;
+  margin-bottom: 12px;
+}
+
+.post-card {
+  background-color: #192734;
+  border: 1px solid #38444d;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.post-card:hover {
+  background-color: #22303c;
+}
+
+.post-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.post-card-button {
+  background: transparent;
+  border: none;
+  color: #8899a6;
+  font-size: 0.95rem;
+  padding: 6px 12px;
+  border-radius: 22px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.post-card-button:hover {
+  background-color: #1a3a4a;
+  color: #1da1f2;
+}

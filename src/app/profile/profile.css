@@ -1,0 +1,144 @@
+.profile-card {
+  background-color: #192734;
+  border: 1px solid #38444d;
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 24px;
+}
+
+.profile-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.profile-info h1 {
+  color: #f0f0f0;
+  margin: 0 0 6px 0;
+}
+
+.profile-email {
+  color: #8899a6;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.profile-container {
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.profile-back {
+  display: block;
+  margin-bottom: 22px;
+  color: #1da1f2;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.profile-back:hover {
+  color: #1b8cd4;
+}
+
+.profile-bio {
+  color: #d9d9d9;
+  font-size: 1.05rem;
+  margin: 14px 0;
+  line-height: 1.4;
+}
+
+.profile-stats {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid #38444d;
+}
+
+.profile-stat-value {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: #f0f0f0;
+}
+
+.profile-stat-label {
+  color: #8899a6;
+  font-size: 0.9rem;
+}
+
+.profile-follow-button {
+  background-color: transparent;
+  color: #1da1f2;
+  border: 2px solid #1da1f2;
+  padding: 10px 22px;
+  border-radius: 24px;
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.profile-follow-button.following {
+  background-color: #1da1f2;
+  color: #15202b;
+}
+
+.profile-follow-button:hover {
+  background-color: #1a3a4a;
+  color: #ffffff;
+}
+
+.profile-posts-title {
+  color: #f0f0f0;
+  margin-bottom: 16px;
+}
+
+.profile-loading {
+  text-align: center;
+  padding: 24px;
+  color: #8899a6;
+}
+
+.profile-no-posts {
+  color: #8899a6;
+  font-style: italic;
+}
+
+.profile-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.profile-pagination-button {
+  padding: 10px 18px;
+  border-radius: 24px;
+  border: 1px solid #38444d;
+  background-color: #192734;
+  color: #e1e8ed;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.profile-pagination-button:hover:not(:disabled) {
+  background-color: #1da1f2;
+  color: #ffffff;
+  border-color: #1da1f2;
+}
+
+.profile-pagination-button:disabled {
+  background-color: #1c2e3d;
+  color: #556677;
+  cursor: not-allowed;
+}
+
+.profile-pagination-info {
+  padding: 10px 18px;
+  color: #8899a6;
+  font-size: 0.9rem;
+}

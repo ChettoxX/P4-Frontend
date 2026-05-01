@@ -1,0 +1,50 @@
+.navbar-link {
+  padding: 10px 18px;
+  border-radius: 24px;
+  font-weight: 600;
+  color: #e1e8ed;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  transition: background-color 0.2s ease;
+}
+
+.navbar-link:hover {
+  background-color: #2c3640;
+}
+
+.navbar-title {
+  color: #f5f5f5;
+  margin-right: 12px;
+  margin-left: 0;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background-color: #15202b;
+  border-bottom: 1px solid #38444d;
+}
+
+.navbar-button {
+  padding: 10px 18px;
+  border-radius: 24px;
+  font-weight: 600;
+  color: #e1e8ed;
+  background-color: transparent;
+  border: 1px solid #38444d;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  transition: background-color 0.2s ease;
+}
+
+.navbar-button:hover {
+  background-color: #2c3640;
+}

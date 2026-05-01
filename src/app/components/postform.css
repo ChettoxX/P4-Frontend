@@ -1,0 +1,49 @@
+.post-form-button {
+  color: #ffffff;
+  background-color: #1da1f2;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 24px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.post-form-button:hover:not(:disabled) {
+  background-color: #1b8cd4;
+}
+
+.post-form-button:disabled {
+  background-color: #104d6e;
+  color: #6a7d8b;
+  cursor: not-allowed;
+}
+
+.post-form {
+  margin-bottom: 24px;
+}
+
+.post-form textarea {
+  width: 100%;
+  min-height: 90px;
+  padding: 12px;
+  border: 1px solid #38444d;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  font-family: inherit;
+  font-size: 1rem;
+  resize: none;
+  box-sizing: border-box;
+  background-color: #192734;
+  color: #e1e8ed;
+  transition: border-color 0.2s ease;
+}
+
+.post-form textarea::placeholder {
+  color: #6e7c87;
+}
+
+.post-form textarea:focus {
+  outline: none;
+  border-color: #1da1f2;
+}

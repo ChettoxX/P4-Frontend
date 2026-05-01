@@ -1,0 +1,160 @@
+.post-detail-container {
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.post-detail-card {
+  background-color: #192734;
+  border: 1px solid #38444d;
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 24px;
+}
+
+.post-detail-back {
+  display: block;
+  margin-bottom: 22px;
+  color: #1da1f2;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.post-detail-back:hover {
+  color: #1b8cd4;
+}
+
+.post-detail-author {
+  text-decoration: none;
+}
+
+.post-detail-author-name {
+  color: #f0f0f0;
+  margin: 0 0 12px 0;
+}
+
+.post-detail-content {
+  color: #d9d9d9;
+  font-size: 1.15rem;
+  margin: 16px 0;
+  line-height: 1.5;
+}
+
+.post-detail-date {
+  color: #8899a6;
+  font-size: 0.85rem;
+}
+
+.post-detail-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #38444d;
+}
+
+.post-detail-button {
+  background: transparent;
+  border: none;
+  color: #8899a6;
+  font-size: 0.95rem;
+  padding: 6px 12px;
+  border-radius: 22px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.post-detail-button:hover {
+  background-color: #1a3a4a;
+  color: #1da1f2;
+}
+
+.comment-form {
+  margin-bottom: 32px;
+}
+
+.comment-form h3 {
+  color: #f0f0f0;
+  margin-bottom: 14px;
+}
+
+.comment-form textarea {
+  width: 100%;
+  min-height: 85px;
+  padding: 12px;
+  border: 1px solid #38444d;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  font-family: inherit;
+  font-size: 1rem;
+  box-sizing: border-box;
+  resize: none;
+  background-color: #192734;
+  color: #e1e8ed;
+  transition: border-color 0.2s ease;
+}
+
+.comment-form textarea::placeholder {
+  color: #6e7c87;
+}
+
+.comment-form textarea:focus {
+  outline: none;
+  border-color: #1da1f2;
+}
+
+.comment-form-button {
+  background-color: #1da1f2;
+  color: #ffffff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 24px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.comment-form-button:hover {
+  background-color: #1b8cd4;
+}
+
+.comments-section h3 {
+  color: #f0f0f0;
+  margin-bottom: 14px;
+}
+
+.comment-item {
+  background-color: #192734;
+  border: 1px solid #38444d;
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+
+.comment-author {
+  text-decoration: none;
+  font-weight: 600;
+  color: #e1e8ed;
+}
+
+.comment-author:hover {
+  color: #1da1f2;
+}
+
+.comment-content {
+  color: #d9d9d9;
+  margin: 10px 0;
+  line-height: 1.4;
+}
+
+.comment-date {
+  color: #8899a6;
+  font-size: 0.78rem;
+}
+
+.no-comments {
+  color: #8899a6;
+  font-style: italic;
+}
